@@ -1,0 +1,23 @@
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "C:\Python315\Lib\tkinter\__init__.py", line 2185, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Python315\Lib\tkinter\__init__.py", line 895, in callit
+    func(*args, **kw)
+    ~~~~^^^^^^^^^^^^^
+  File "C:\claudepro\pq-blockchain-project\capture_gui.py", line 129, in grab_tx
+    with_titlebar(grab_window_dc(app)) \
+                  ~~~~~~~~~~~~~~^^^^^
+  File "C:\claudepro\pq-blockchain-project\capture_gui.py", line 79, in grab_window_dc
+    img = Image.frombuffer("RGBX", (w, h), buf.raw, "raw", "BGRA", 0, 1)
+  File "C:\Python315\Lib\site-packages\PIL\Image.py", line 3362, in frombuffer
+    return frombytes(mode, size, data, decoder_name, args)
+  File "C:\Python315\Lib\site-packages\PIL\Image.py", line 3299, in frombytes
+    im.frombytes(data, decoder_name, decoder_args)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python315\Lib\site-packages\PIL\Image.py", line 959, in frombytes
+    d = _getdecoder(self.mode, decoder_name, decoder_args)
+  File "C:\Python315\Lib\site-packages\PIL\Image.py", line 526, in _getdecoder
+    return decoder(mode, *args + extra)
+ValueError: unknown raw mode for given image mode
