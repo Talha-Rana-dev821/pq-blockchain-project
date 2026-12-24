@@ -91,3 +91,8 @@ venv/
 Notes: keys are generated at runtime with `secrets.token_bytes`, so no private
 keys need committing; do not add hardcoded key material. The lecture zip should
 not be uploaded — only the project source files and these documents.
+https://drive.google.com/file/d/1SR-2vCjnVd_Yoa0PLOfs6bseoioh_33N/view?usp=sharing
+https://drive.google.com/file/d/1SR-2vCjnVd_Yoa0PLOfs6bseoioh_33N/view?usp=sharing
+## Project Demonstration Video
+
+[Watch Project Demo – Post-Quantum Secure Blockchain Transaction Network](https://drive.google.com/file/d/1SR-2vCjnVd_Yoa0PLOfs6bseoioh_33N/view?usp=sharing)
